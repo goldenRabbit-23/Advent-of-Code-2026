@@ -12,7 +12,7 @@ Each day lives in its own folder, with:
 
 | Day | Title | Summary |
 |-----|-------|---------|
-| 01  |       |         |
+| 01  | Dusty Shed | Multiply the three most common IDs (P1) and the three least common IDs (P2). |
 | 02  |       |         |
 | 03  |       |         |
 | 04  |       |         |
