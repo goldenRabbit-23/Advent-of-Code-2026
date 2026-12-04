@@ -15,7 +15,7 @@ Each day lives in its own folder, with:
 | 01  | Dusty Shed | Multiply the three most common IDs (P1) and the three least common IDs (P2). |
 | 02  | Fulminating Farmland | Compute the robot's travel distance for the program (P1) and the maximum distance over all rearrangements (P2). |
 | 03  | Foggy Forest | Count axis-aligned squares (P1) and all squares, including rotated ones (P2). |
-| 04  |       |         |
+| 04  | Perilous Pier | Find the shortest repeating instruction sequence that reprints each barcode (P1) and all barcodes concatenated into one (P2). |
 | 05  |       |         |
 | 06  |       |         |
 | 07  |       |         |
