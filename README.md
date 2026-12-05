@@ -16,7 +16,7 @@ Each day lives in its own folder, with:
 | 02  | Fulminating Farmland | Compute the robot's travel distance for the program (P1) and the maximum distance over all rearrangements (P2). |
 | 03  | Foggy Forest | Count axis-aligned squares (P1) and all squares, including rotated ones (P2). |
 | 04  | Perilous Pier | Find the shortest repeating instruction sequence that reprints each barcode (P1) and all barcodes concatenated into one (P2). |
-| 05  |       |         |
+| 05  | Rhythmic Factory | Sum every microwave value reachable in at most three button presses (P1) and in any number of presses within four digits (P2). |
 | 06  |       |         |
 | 07  |       |         |
 | 08  |       |         |
