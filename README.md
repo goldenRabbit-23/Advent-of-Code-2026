@@ -17,7 +17,7 @@ Each day lives in its own folder, with:
 | 03  | Foggy Forest | Count axis-aligned squares (P1) and all squares, including rotated ones (P2). |
 | 04  | Perilous Pier | Find the shortest repeating instruction sequence that reprints each barcode (P1) and all barcodes concatenated into one (P2). |
 | 05  | Rhythmic Factory | Sum every microwave value reachable in at most three button presses (P1) and in any number of presses within four digits (P2). |
-| 06  |       |         |
+| 06  | Obscured Airfield | Untangle the light grid from its wiring to find the center light (P1) and orient it by three anchor lights to locate light 2026 (P2). |
 | 07  |       |         |
 | 08  |       |         |
 | 09  |       |         |
