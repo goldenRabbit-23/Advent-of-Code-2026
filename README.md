@@ -18,7 +18,7 @@ Each day lives in its own folder, with:
 | 04  | Perilous Pier | Find the shortest repeating instruction sequence that reprints each barcode (P1) and all barcodes concatenated into one (P2). |
 | 05  | Rhythmic Factory | Sum every microwave value reachable in at most three button presses (P1) and in any number of presses within four digits (P2). |
 | 06  | Obscured Airfield | Untangle the light grid from its wiring to find the center light (P1) and orient it by three anchor lights to locate light 2026 (P2). |
-| 07  |       |         |
+| 07  | Lava Flows | Resolve chained location instructions to find the SHOVEL (P1) and solve them as a system of linear equations to find X (P2). |
 | 08  |       |         |
 | 09  |       |         |
 | 10  |       |         |
