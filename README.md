@@ -20,7 +20,7 @@ Each day lives in its own folder, with:
 | 06  | Obscured Airfield | Untangle the light grid from its wiring to find the center light (P1) and orient it by three anchor lights to locate light 2026 (P2). |
 | 07  | Lava Flows | Resolve chained location instructions to find the SHOVEL (P1) and solve them as a system of linear equations to find X (P2). |
 | 08  | Word Pass | Extend the seed by appending reversed slices to read the password (P1) and trace each letter back to the seed to read it at a 10¹⁴ offset (P2). |
-| 09  |       |         |
+| 09  | Peaceful Parlor | Deduce the damaged mainboard traces that have only one possible shape (P1) and repair every trace into a single closed loop by propagating edge constraints (P2). |
 | 10  |       |         |
 | 11  |       |         |
 | 12  |       |         |
