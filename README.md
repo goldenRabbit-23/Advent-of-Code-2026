@@ -21,6 +21,6 @@ Each day lives in its own folder, with:
 | 07  | Lava Flows | Resolve chained location instructions to find the SHOVEL (P1) and solve them as a system of linear equations to find X (P2). |
 | 08  | Word Pass | Extend the seed by appending reversed slices to read the password (P1) and trace each letter back to the seed to read it at a 10¹⁴ offset (P2). |
 | 09  | Peaceful Parlor | Deduce the damaged mainboard traces that have only one possible shape (P1) and repair every trace into a single closed loop by propagating edge constraints (P2). |
-| 10  |       |         |
+| 10  | Icy Expanse | Sum each robot's BFS distance to the nearest shelter (P1) and find the fewest broadcast moves that put every robot in a shelter at once with A* over joint robot states (P2). |
 | 11  |       |         |
 | 12  |       |         |
