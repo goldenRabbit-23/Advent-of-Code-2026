@@ -22,5 +22,5 @@ Each day lives in its own folder, with:
 | 08  | Word Pass | Extend the seed by appending reversed slices to read the password (P1) and trace each letter back to the seed to read it at a 10¹⁴ offset (P2). |
 | 09  | Peaceful Parlor | Deduce the damaged mainboard traces that have only one possible shape (P1) and repair every trace into a single closed loop by propagating edge constraints (P2). |
 | 10  | Icy Expanse | Sum each robot's BFS distance to the nearest shelter (P1) and find the fewest broadcast moves that put every robot in a shelter at once with A* over joint robot states (P2). |
-| 11  |       |         |
+| 11  | Sprawling Warehouse | Run the conditional accumulator program on item 2026 to find its location (P1) and count every location ID that maps to 2026 by propagating intervals backward through the program (P2). |
 | 12  |       |         |
